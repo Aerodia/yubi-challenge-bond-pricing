@@ -34,3 +34,7 @@ CSV input/formula protection is automated in the component suite. Browser-local 
 ## Release
 
 Required root structure is present. SUBMISSION.md follows all eight sections and remains under800 words. The frozen target is the tested implementation commit; a subsequent metadata-only commit records that SHA because a commit cannot embed its own hash. No code, dependency, workflow or tested artifact changes after that freeze. GitHub publication and CI results are recorded in TASKS.md when observed. The user handles coordinator submission.
+
+Frozen tested implementation: `5d11a8208de36637d4fe17c28edadb28e4ce8591`. This commit is the new repository root; no upstream Git ancestors are present. The release metadata commit only replaces the target-SHA field and records delivery evidence.
+
+Public repository: https://github.com/Aerodia/yubi-challenge-bond-pricing. The frozen implementation GitHub Actions run [47624710680](https://github.com/Aerodia/yubi-challenge-bond-pricing/actions/runs/47624710680) completed successfully on Ubuntu. Remote `main` was verified at the implementation SHA before the metadata follow-up.

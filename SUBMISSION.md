@@ -6,7 +6,7 @@
 
 **GitHub Repository Link:** https://github.com/aerodia/yubi-challenge-bond-pricing
 
-**Target Commit Hash:** PENDING_RELEASE_FREEZE
+**Target Commit Hash:** `5d11a8208de36637d4fe17c28edadb28e4ce8591`
 
 ## 1. Problem Definition
 

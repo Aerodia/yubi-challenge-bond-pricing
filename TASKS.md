@@ -12,7 +12,7 @@ Scope: Problem 1 - High-Precision Bond Pricing Engine. Broker-inspired analysis 
 | T06 | Reproducible runtime, benchmark and one-command run | Lead | T01; final metrics depend T03/T05 | Complete | Python3.13.7 frozen install; clean startup19.289s; varied89.16 valuations/s |
 | T07 | README, <=800-word SUBMISSION, provenance, audit log | Lead | T02-T06 | Complete | 712 words, eight sections, actual benchmarks, candidate details and provenance; SHA filled after freeze |
 | T08 | Full suite, UI browser checks, integration review | Lead + agents | T03-T07 | Complete | 271 backend +8 JS pass; desktop/browser workflows;390px mobile measured without overflow |
-| T09 | Fresh Git history, publish, verify remote and frozen SHA | Lead | T08 | Active | All checks passed; prepare fresh initial implementation commit and public repository; verify remote/CI |
+| T09 | Fresh Git history, publish, verify remote and frozen SHA | Lead | T08 | Complete | Public https://github.com/Aerodia/yubi-challenge-bond-pricing; frozen5d11a8208de36637d4fe17c28edadb28e4ce8591; initial GitHub Actions passed |
 
 ## Collaboration and ownership
 
@@ -34,3 +34,12 @@ Maximum three focused agents plus the lead. Backend owns `src/bond_engine/analyt
 - `POST /api/analyze`: `{bond: PriceRequest, quantity: integer, shocks_basis_points: decimal[]}`. Response `{base: existing price response, position: {quantity, face_value, clean_value, accrued_interest, settlement_value, dv01}, scenarios: [{shock_basis_points, clean_price, dirty_price, position_pnl, price_change_percent}]}`. Default shocks -100,-50,0,50,100. PnL measured on dirty value at fixed settlement. Curve shocks in bp; flat yield shift bp/100 percentage points.
 - `POST /api/yield`: `{bond: PriceRequest, clean_price: decimal}`. Flat-yield mode only; yield field may be omitted for inversion. Response `{yield_percent, iterations, repriced_clean_price, error}`. Target price is currency amount for one bond's supplied face value.
 - Display USD/local Treasury snapshot semantics honestly. Saved comparisons are local browser analysis snapshots. No live execution claims.
+
+## Delivery evidence
+
+- New root implementation commit: `5d11a8208de36637d4fe17c28edadb28e4ce8591`; no upstream Git ancestors.
+- Public repository: https://github.com/Aerodia/yubi-challenge-bond-pricing; `main` remote verified.
+- Frozen implementation CI succeeded: https://github.com/Aerodia/yubi-challenge-bond-pricing/actions/runs/47624710680 (Ubuntu, Python3.13.7, Node24.18.0).
+- Release metadata follow-up only records frozen SHA and delivery evidence in SUBMISSION.md, TASKS.md and docs/VERIFICATION.md.
+- Submission profile confirmed by user. Write-up712words; eight sections. No coordinator message sent.
+- Native startup19.289s; Docker unavailable, disclosed. Final local271backend +8component tests pass.
