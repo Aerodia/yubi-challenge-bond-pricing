@@ -1,0 +1,13 @@
+{
+  "command": "make run",
+  "clean_project_environment": true,
+  "bootstrap_uv_version": "0.8.15",
+  "python": "3.13.7",
+  "seconds_to_health": 19.289,
+  "health": {
+    "status": "ok",
+    "market_data_as_of": "2026-12-03",
+    "observations": 4232
+  },
+  "scope": "fresh .tools/.runtime; native macOS arm64; downloads over current connection, shared system package caches may exist; not a Docker cold build"
+}

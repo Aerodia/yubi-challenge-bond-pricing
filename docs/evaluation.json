@@ -1,0 +1,48 @@
+{
+  "data_as_of": "2026-12-03",
+  "observation_count": 4232,
+  "trained_through": "2026-12-03",
+  "training_observations": 3385,
+  "test_observations": 847,
+  "forecast_next_observation_percent": {
+    "1": 4.291257,
+    "3": 4.340038,
+    "6": 4.523819,
+    "12": 4.711715,
+    "24": 4.859128,
+    "36": 4.889498,
+    "60": 4.918051,
+    "84": 4.986983,
+    "120": 5.076603,
+    "240": 5.465943,
+    "360": 5.415623
+  },
+  "forecast_validation": {
+    "model_mae_percentage_points": 0.035147,
+    "model_rmse_percentage_points": 0.048571,
+    "persistence_mae_percentage_points": 0.034241,
+    "persistence_rmse_percentage_points": 0.048243,
+    "test_predictions": 9317
+  },
+  "sample_valuation": {
+    "instrument": "5Y semiannual fixed coupon; face 1,000,000; Treasury curve mode",
+    "clean_price": "1000000.00000000",
+    "dirty_price": "1000000.00000000",
+    "accrued_interest": "0.00000000",
+    "dv01": "449.47126548",
+    "modified_duration": "4.49471265",
+    "convexity": "21.58411633",
+    "cashflow_count": 10
+  },
+  "benchmark": {
+    "iterations": 150,
+    "p50_latency_ms": 2.7532,
+    "p95_latency_ms": 2.8109,
+    "throughput_per_second": 362.5,
+    "python_version": "3.13.7",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "logical_cpu_count": 10
+  },
+  "pricing_authority": "deterministic Decimal cashflow engine; forecaster is not used for valuation"
+}

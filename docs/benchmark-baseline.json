@@ -1,0 +1,18 @@
+{
+  "command": "python scripts/benchmark.py --samples 300",
+  "seed": 20261206,
+  "samples": 300,
+  "warmup": 10,
+  "workload": "50% flat yield / 50% Treasury curve; 1-25Y; all 6 day counts; 1/2/4/12 coupons; face 100/1000/1M; coupon 0-9%; flat yield -0.5-12%",
+  "snapshot_date": "2026-12-03",
+  "decimal_precision": 34,
+  "p50_ms": 4.8316,
+  "p95_ms": 64.5804,
+  "mean_ms": 12.7677,
+  "stdev_ms": 20.1168,
+  "throughput_per_second": 78.32,
+  "python": "3.13.7",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "logical_cpus": 10,
+  "limitations": "Single-process serial engine microbenchmark; workload-dependent, no HTTP/load-test SLA or cold container build measurement."
+}
